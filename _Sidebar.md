@@ -26,10 +26,9 @@
 ## Technical
 - [Integrations](Integrations)
 - [Configuration](Configuration)
-<img width="487" height="487" alt="logopizdilovo" src="https://github.com/user-attachments/assets/55549146-6e0d-4f83-b48d-9b39ce2ad782" />
-
 - [Multiplayer and Server Sync](Multiplayer-and-Server-Sync)
 - [Internal or Unfinished Content](Internal-or-Unfinished-Content)
 - [Troubleshooting](Troubleshooting)
 - [Content Map](Content-Map)
 - [Audit Notes](Audit-Notes)
+

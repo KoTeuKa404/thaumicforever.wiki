@@ -6,7 +6,7 @@
 * Minecraft Forge **14.23.5.x**
 * Thaumcraft **6.1.BETA26**
 * MixinBooter **10.5+**
-* Java 8
+* Java 8+
 
 JEI is strongly recommended because Thaumic Forever adds many crafting, crucible and infusion recipes.
 

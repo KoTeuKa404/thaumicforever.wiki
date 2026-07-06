@@ -11,7 +11,7 @@ Thaumic Forever expands the crucible with grouped research rather than one flat 
 | `TERRAALKIMIA` | Earth, ores and mineral products |
 | `VICTUSALKIMIA` | Life-related materials |
 | `HERBAALKIMIA` | Plants and growth |
-| `SEED` | Seed conversion and propagation |
+| `SEED` | Nature Seed: instantly grows saplings; using it on an Oak Sapling generates a large magical tree of the kind found in Magical Forests |
 | `IGNISALKIMIA` | Fire-aligned products |
 | `PRAECANTATIOALKIMIA` | Magical materials |
 | `ELDRITCHALKIMIA` | Eldritch resources |

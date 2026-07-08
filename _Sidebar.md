@@ -12,7 +12,7 @@
 - [Artifice and Machines](Artifice-and-Machines)
 - [Aura Nodes and Primal Aura](Aura-Nodes-and-Primal-Aura)
 - [Golemancy, Cores and Seals](Golemancy-Cores-and-Seals)
-- [New Infusion and Baubles](New-Infusion-and-Baubles)
+- [Infusion and Baubles](Infusion-and-Baubles)
 - [Infusion Enchantments](Infusion-Enchantments)
 
 ## Content

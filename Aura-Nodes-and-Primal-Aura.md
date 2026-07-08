@@ -96,9 +96,11 @@ A jarred node can be picked up, moved and placed elsewhere. While inside the jar
 
 ## Node Magnet
 
-The Node Magnet is used to move aura nodes. It attracts a nearby unstabilized node toward itself and consumes magical energy in the process.
+The Node Magnet is used to pull nearby aura nodes toward itself. It only works with unstabilized nodes.
 
-Moving nodes is risky and can create flux or other side effects. Valuable nodes should be stabilized after relocation.
+Moving a node with the magnet is risky. During attraction, wisps may appear and attack the magnet. The process also releases flux, so repeated or careless node movement can pollute the local aura.
+
+After moving a valuable node, it is recommended to stabilize it before using it in a base or automation setup.
 
 ## Primal Node
 

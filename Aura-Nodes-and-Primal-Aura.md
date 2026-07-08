@@ -86,7 +86,7 @@ The Advanced Node Stabilizer is a stronger version. It can protect the node more
 
 The Node Transducer works with a stabilized node and converts it into an Energized Node.
 
-An Energized Node no longer works like a normal aura node. It no longer stores or regenerates vis for direct wand charging. Instead, it produces centivis output for compatible relay and charging systems.
+An Energized Node no longer works like a normal aura node. It no longer stores or regenerates vis for direct wand charging. Instead, it produces centi-vis output for compatible relay and charging systems.
 
 ## Node in a Jar
 

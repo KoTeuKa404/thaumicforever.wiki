@@ -104,8 +104,6 @@ Moving nodes this way is unsafe. The process can release flux near the dragged n
 
 The magnet is fragile and can break if it is pushed or moved too violently. The owner can pick it back up by sneaking and right-clicking it.
 
-After relocating a valuable node, stabilize it before using it in a base or automation setup.
-
 ## Primal Node
 
 The `PRIMALNODE` research unlocks advanced interaction between aura nodes and primordial energy.

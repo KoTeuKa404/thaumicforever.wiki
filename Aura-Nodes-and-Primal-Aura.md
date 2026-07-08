@@ -110,17 +110,23 @@ The `PRIMALNODE` research unlocks advanced interaction between aura nodes and pr
 
 Using primordial power on a node can improve or alter its aspect composition and regeneration behavior, but the process is unstable and can release flux or cause dangerous side effects.
 
-## Aura Totems and converters
+## Primal Aura Converter and Crystallizer
 
-Aura Totems manipulate Primal Aura between chunks. They work only with the six primal aspects and accept primal vis crystals, not arbitrary compound-aspect crystals.
+The **Primal Aura Converter** turns centi-vis received through a Port into Primal Aura in the current chunk.
 
-The Primal Aura Converter, Ports, Crystallizer and wand charging infrastructure connect Primal Aura and node energy to practical systems.
+## Crystallizer
+
+The Crystallizer creates vis crystals from supplied CV or surplus local Primal Aura.
+
+When CV is provided through a Port, the Crystallizer stores it by aspect and condenses it into a matching vis crystal once enough CV has been collected.
+
+If no usable CV is available, the Crystallizer switches to local Primal Aura mode. In this mode, it looks for the strongest primal aspect above the chunk's natural base level, drains part of that surplus, and creates the matching primal vis crystal.
+
+Crystals are inserted into the inventory in front of the block. If no valid inventory is available, they are dropped into the world.
 
 ## Safety advice
 
-* Stabilize valuable nodes before experimenting.
 * Do not place Hungry, Sinister or Tainted nodes near a base.
 * Be careful when moving nodes with a Node Magnet.
 * Do not break energized node setups while they are active.
 * Monitor all six primal aura values, not only total aura.
-* Back up important worlds before transporting or converting rare nodes.

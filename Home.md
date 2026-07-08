@@ -16,7 +16,7 @@ Current project version: **7.1.7**.
 
 | System | Highlights |
 | --- | --- |
-| Research | TC4-style notes, Great Research Table, a large main category and Primal endgame |
+| Research | TC4-style notes, Double Research Table(TC3-research), a large main category and Primal endgame |
 | Thaumaturgy | Modular wands, rods, caps, staves, scepters and wand charging |
 | Auromancy | Calm, Cleanse, Flight, Blink, Chain Lightning, Primal effects and more |
 | Artifice | Compressor, Duplicator, Flux Scraper, Void Chest, Arcane Turret and time machines |

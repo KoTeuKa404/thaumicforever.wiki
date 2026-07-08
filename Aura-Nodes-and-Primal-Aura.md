@@ -33,3 +33,90 @@ Related aura technologies branch from the same system:
 | `WANDCHARGE` | Wand charging infrastructure using advanced node and centivis systems. |
 
 Some researches are hidden and appear only after the required parent researches, scans, items or crafting steps are completed.
+
+## Primal Aura
+
+Primal Aura is stored per chunk as six independent aspect values. Each biome has its own natural balance, so some aspects are more common in certain areas than others.
+
+Primal Aura slowly regenerates toward its local base values. Aura nodes can influence this regeneration: a node rich in certain aspects helps the surrounding primal aura recover more strongly toward those primal roots.
+
+## Ordinary Thaumcraft vis
+
+By default, Primal Aura can help refill ordinary Thaumcraft vis. This conversion stops when any primal aspect drops below 40% of its base value, preventing the primal aura from being completely drained.
+
+The config also includes an experimental node-bound aura mode. When enabled, ordinary Thaumcraft vis is controlled more directly by nearby Thaumic Forever aura nodes instead of being freely restored from Primal Aura.
+
+## Aura Nodes
+
+Aura nodes are physical magical entities found in the world. Each node stores one or more aspects and has a size based on the total amount of aspects inside it.
+
+Nodes can regenerate their stored aspects over time, interact with nearby nodes and be used as sources of magical energy. Wands, staves and scepters can be charged from nodes by drawing their stored aspects and converting them into primal charge.
+
+## Node types
+
+| Node type | Description |
+| --- | --- |
+| Normal | The common node type. It usually contains 1-3 random aspects and can slowly support local aura. |
+| Pure | Contains Life or Aura aspects. It can purify flux and spread Magical Forest biome nearby. |
+| Sinister | Contains Darkness or Undead aspects. It can spread Eerie biome when enabled in config and may attract hostile creatures. |
+| Hungry | Contains Void. Pulls in items and living entities, damages nearby creatures, consumes blocks and absorbs their aspects. |
+| Tainted | Corrupted node type. Adds flux, may spawn taint seeds and can corrupt nearby biomes into tainted variants. |
+| Unstable | Volatile node type. Can lose aspects over time and spawn wisps based on its stored aspects. |
+
+## Node regeneration types
+
+Nodes also have a regeneration subtype. This is separate from the main node type.
+
+| Regeneration type | Meaning |
+| --- | --- |
+| Bright | Faster regeneration. |
+| Normal | Standard regeneration. |
+| Pale | Slower regeneration. |
+| Fading | Does not regenerate naturally. |
+
+## Stabilizers
+
+The Node Stabilizer holds a node above it and makes it safer to work with. It prevents dangerous node interactions, can stop unstable behavior, and may slowly improve a fading node.
+
+The stabilizer does not fully drain the node, but it reduces the node's regeneration speed. A redstone signal disables the stabilizer.
+
+The Advanced Node Stabilizer is a stronger version. It can protect the node more reliably, allows more controlled aspect extraction, and works with Ports for automation.
+
+## Node Transducer and Energized Nodes
+
+The Node Transducer works with a stabilized node and converts it into an Energized Node.
+
+An Energized Node no longer works like a normal aura node. It no longer stores or regenerates vis for direct wand charging. Instead, it produces centivis output for compatible relay and charging systems.
+
+## Node in a Jar
+
+Aura nodes can be captured using the Node in a Jar structure. Build the jar structure around a node and apply Salis Mundus to contain it.
+
+A jarred node can be picked up, moved and placed elsewhere. While inside the jar, the node is dormant and cannot be used normally. Capturing a node can damage it, so rare nodes should be handled carefully.
+
+## Node Magnet
+
+The Node Magnet is used to move aura nodes. It attracts a nearby unstabilized node toward itself and consumes magical energy in the process.
+
+Moving nodes is risky and can create flux or other side effects. Valuable nodes should be stabilized after relocation.
+
+## Primal Node
+
+The `PRIMALNODE` research unlocks advanced interaction between aura nodes and primordial energy.
+
+Using primordial power on a node can improve or alter its aspect composition and regeneration behavior, but the process is unstable and can release flux or cause dangerous side effects.
+
+## Aura Totems and converters
+
+Aura Totems manipulate Primal Aura between chunks. They work only with the six primal aspects and accept primal vis crystals, not arbitrary compound-aspect crystals.
+
+The Primal Aura Converter, Ports, Crystallizer and wand charging infrastructure connect Primal Aura and node energy to practical systems.
+
+## Safety advice
+
+* Stabilize valuable nodes before experimenting.
+* Do not place Hungry, Sinister or Tainted nodes near a base.
+* Be careful when moving nodes with a Node Magnet.
+* Do not break energized node setups while they are active.
+* Monitor all six primal aura values, not only total aura.
+* Back up important worlds before transporting or converting rare nodes.

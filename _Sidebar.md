@@ -6,14 +6,14 @@
 - [Research Tree Overview](Research-Tree-Overview)
 
 ## Core systems
-- [Wands](Wands)
 - [Foci](Foci)
-- [Alchemy and Crucible Recipes](Alchemy-and-Crucible-Recipes)
-- [Artifice and Machines](Artifice-and-Machines)
+- [Wands](Wands)
 - [Aura Nodes and Primal Aura](Aura-Nodes-and-Primal-Aura)
+- [Artifice and Machines](Artifice-and-Machines)
 - [Golemancy, Cores and Seals](Golemancy-Cores-and-Seals)
+- [Alchemy and Crucible Recipes](Alchemy-and-Crucible-Recipes)
 - [Infusion and Baubles](Infusion-and-Baubles)
-- [Infusion Enchantments](Infusion-Enchantments)
+- [Primal Category](Primal-Category)
 
 ## Content
 - [Items, Materials and Components](Items-Materials-and-Components)
@@ -26,9 +26,7 @@
 ## Technical
 - [Integrations](Integrations)
 - [Configuration](Configuration)
-- [Multiplayer and Server Sync](Multiplayer-and-Server-Sync)
-- [Internal or Unfinished Content](Internal-or-Unfinished-Content)
 - [Troubleshooting](Troubleshooting)
 - [Content Map](Content-Map)
-- [Audit Notes](Audit-Notes)
+
 

@@ -18,7 +18,6 @@
 ## Content
 - [Items, Materials and Components](Items-Materials-and-Components)
 - [Combat and Tools](Combat-and-Tools)
-- [Food and Consumables](Food-and-Consumables)
 - [Blocks and Decoration](Blocks-and-Decoration)
 - [Entities and Mobs](Entities-and-Mobs)
 - [World Generation and Structures](World-Generation-and-Structures)

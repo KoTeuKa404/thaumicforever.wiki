@@ -128,7 +128,6 @@ Hilltop Stones can attempt to generate in **any Overworld biome**, but only on s
 | Sky requirement | The selected surface position must have open sky |
 | Ground requirement | The block below the surface position must not be liquid |
 | Template size | **7×5×7** |
-| Rotation | Fixed |
 
 ### Contents
 
@@ -154,7 +153,6 @@ Obsidian Totems generate on the surface in **any Overworld biome**.
 | Attempt rate | `1 in Obsidian Totem Spawn Chance` chunks |
 | Default attempt rate | **1 in 300 chunks** |
 | Height | Surface height |
-| Rotation | Fixed |
 
 The selected location must have:
 
@@ -196,7 +194,6 @@ Thaumic Houses generate only when `Enable Thaumic House Generation` is enabled.
 | Default attempt rate | **1 in 300 eligible chunks** |
 | Height | Surface height |
 | Template size | **12×10×15** |
-| Rotation | Fixed |
 
 The biome check is performed at the **chunk origin**. If that position is inside the Magical Forest biome, the generator then chooses a random X/Z position inside the chunk for the actual structure.
 
@@ -234,7 +231,6 @@ Underloot is a hidden underground structure that can generate in **any Overworld
 | Attempt rate | **1 in 250 chunks** |
 | Origin height | **Y 10–30** |
 | Template size | **9×10×11** |
-| Rotation | Fixed |
 
 After the generation roll succeeds, a random X/Z position is selected inside the chunk and the origin is placed between Y 10 and Y 30.
 
@@ -272,7 +268,6 @@ The Taiga Maze is a large underground dungeon generated in Taiga-type biomes.
 | Origin height | **Y 10–40** |
 | Template | `mazee` |
 | Template size | **176×17×182** |
-| Rotation | Fixed |
 | Full terrain validation | None |
 
 The generation chance is checked before the biome requirement. After the generator chooses a random X/Z position and a random Y level from 10 to 40, then checks whether the biome at that position is a `BiomeTaiga`.

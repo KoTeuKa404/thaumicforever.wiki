@@ -12,7 +12,7 @@ All height ranges in this page are inclusive.
 
 | Feature | Biome | Height | Attempts per chunk | Vein size | Replaces | Configuration |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| Aquareia Ore | Exact position must be in `thaumcraft:magical_forest` | Y 28–31 | 8 | 2–6 | Stone | `Enable Aquareia Ore Generation` |
+| Aquareia Ore | `thaumcraft:magical_forest` | Y 28–31 | 8 | 2–6 | Stone | `Enable Aquareia Ore Generation` |
 | Ancient Amber | Any Overworld biome | Y 4–15 | 1 | 4–12 | Stone | `Enable Ancient Ore Generation` |
 | Ancient Cinnabar | Any Overworld biome | Y 6–23 | 1 | 4–12 | Stone | `Enable Ancient Ore Generation` |
 | Ancient Coal | Any Overworld biome | Y 8–19 | 1 | 4–12 | Stone | `Enable Ancient Ore Generation` |

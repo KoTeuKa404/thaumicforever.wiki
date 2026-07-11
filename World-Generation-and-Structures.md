@@ -10,7 +10,7 @@ All height ranges in this page are inclusive.
 
 ### Overworld ores
 
-| Feature | Biome | Height | Attempts per chunk | Vein size | Replaces | Configuration |
+| Feature | Biome | Height  | Attempts per chunk | Vein size | Replaces | Configuration |
 | --- | --- | ---: | ---: | ---: | --- | --- |
 | Aquareia Ore | `thaumcraft:magical_forest` | Y 28–31 | 8 | 2–6 | Stone | `Enable Aquareia Ore Generation` |
 | Ancient Amber | Any Overworld biome | Y 4–15 | 1 | 4–12 | Stone | `Enable Ancient Ore Generation` |

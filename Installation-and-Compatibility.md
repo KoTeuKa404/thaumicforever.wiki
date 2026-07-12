@@ -19,7 +19,7 @@ JEI is strongly recommended because Thaumic Forever adds many crafting, crucible
 
 ## Optional integrations
 
-Thaumic Forever detects optional mods at runtime. Current source includes content or recipe hooks for Botania, Immersive Engineering alchemy entries, Industrial Upgrade, Thaumic Additions and Thaumic Tinkerer Unofficial resources. See [Integrations](Integrations).
+Thaumic Forever detects optional mods at runtime. Current version includes content or recipe hooks for Botania, Immersive Engineering alchemy entries, Industrial Upgrade, Thaumic Additions and Thaumic Tinkerer Unofficial resources. See [Integrations](Integrations).
 
 
 ## Common problems

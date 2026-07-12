@@ -30,4 +30,3 @@ Thaumic Forever detects optional mods at runtime. Current version includes conte
 | Missing Bauble slots | This feature works only with the original `Baubles` mod. Forks or replacements of Baubles may not be compatible. |
 | No addon recipes | Some optional addon recipes appear only when the required addons or integration mods are installed. If the related mod is missing, those recipes will not be registered. |
 | No structures or ores | Check config values and newly generated chunks. |
-| Missing optional recipes | Check that the relevant integration mod is installed and that its item registry IDs match the expected ones. |

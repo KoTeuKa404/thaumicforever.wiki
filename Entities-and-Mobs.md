@@ -259,13 +259,15 @@ Possible goods include:
 * Blue Rose;
 * Sanity Soap;
 * Bath Salts;
-* Wand.
+* Silver Cap.
 
 More advanced offers become available as the Wizard gains trading levels.
 
 ## Void Trader
 
-The Void Trader is a large, stationary and invulnerable merchant that appears near a player's personal structure in the Void world.
+See the dedicated [Void Trader](Void-Trader) guide for the complete access route, configuration format and custom requirement examples.
+
+The Void Trader is a large, stationary and invulnerable merchant that appears in the separate trader structure south of a player's personal structure in the Void world. It is a temporary endgame merchant rather than a villager: it uses a custom nine-slot offer screen, accepts exact item requirements and has no normal villager levels.
 
 | Property | Value |
 | --- | ---: |
@@ -276,21 +278,50 @@ The Void Trader is a large, stationary and invulnerable merchant that appears ne
 | Maximum trade requirements | 3 item types |
 | Despawning | Disappears when its visit ends |
 
-The spawn interval and notification message can be changed in the configuration.
+The schedule uses Overworld time even while the player is in the Void dimension. The spawn interval and notification message can be changed in the configuration. The trader cannot be damaged, pushed or naturally despawned while its visit is active.
 
 ### Offers
 
-Each appearance gives the Void Trader nine random, non-duplicate offers from its current item pool.
+Each appearance gives the Void Trader nine random, non-duplicate offers from its current item pool. The built-in pool currently contains the following thirteen entries:
+
+| Offer | Requirements |
+| --- | --- |
+| Knowledge Epiphany: Void Beacon (`VOID_BEACON`) | Loot Bag with 224 coins, Nether Star, Dragon's Breath x4 |
+| Knowledge Epiphany: Temporal Accelerator (`PRIMALTIMESTONE`) | Loot Bag with 446 coins, Condensed Primal Pearl, Matterya Block |
+| Knowledge Epiphany: Primal Tools (`PRIMALTOOLS`) | Loot Bag with 112 coins, Primal Block, Void Metal |
+| Mask | Loot Bag with 82 coins, Orb of Soul |
+| Greedy Ring | Loot Bag with 176 coins, Thaumcraft Baubles meta 5 |
+| Broken Future Lens | Loot Bag with 160 coins, Nether Star, Thaumcraft Goggles |
+| Warp Blade | Loot Bag with 240 coins, Primal Ingots x7, Void Sword |
+| Golem Core: Primal | Loot Bag with 208 coins, Nether Star Block, Primordial Pearl |
+| Knowledge Epiphany: Focus Effect: Primal Rupture (`PRIMAL_RUPTURE`) | Loot Bag with 144 coins, Condensed Primal Pearl, Nether Star Block |
+| Knowledge Epiphany: Amulet of Taint (`TAINT_AMULET`) | Loot Bag with 128 coins |
+| Knowledge Epiphany: Void Singularity (`VOID_SINGULARITY`) | Loot Bag with 384 coins, Nether Star Block x4 |
+| Trade Reroll | Loot Bag with 900 coins |
+| Flux Lamp | Coins x32 |
+
+A Loot Bag with a listed amount stores that many coins and can be right-clicked to release them as coin items.
 
 The pool contains rare equipment, artifacts and Knowledge Epiphanies. Additional offers can be added through the configuration.
 
-Each offer can be purchased only once. After a successful purchase, that item disappears from the trader's current inventory.
+Each offer can be purchased only once. After a successful purchase, that item disappears from the trader's current inventory. The requirements must match the item and NBT data exactly; placing a visually similar item in the payment slot is not enough.
 
 ### Trade Reroll
 
 Using a **Trade Reroll** on the Void Trader replaces all of its current offers with a new random selection.
 
 The item is consumed unless the player is in Creative mode.
+
+### Access and schedule
+
+The normal route to the trader is:
+
+1. Unlock Crystal World through the Primal research route.
+2. Create or enter your personal Void structure with the Crystal World artifact.
+3. Travel south from the main structure to the separate trader platform.
+4. Wait for the next scheduled visit.
+
+The trader remains for three Overworld days, then its entity and temporary interior are removed; the surrounding barrier shell can remain as a marker. The next visit is scheduled randomly between the configured minimum and maximum delay. See [Configuration](Configuration#void-trader) for the settings and [Obtaining Items and Content](Obtaining-Items-and-Content#void-trader) for the acquisition route of each offer.
 
 ## Guardian Mannequin
 

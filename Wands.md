@@ -10,7 +10,7 @@ Thaumic Forever restores a modular wand progression alongside Thaumcraft 6 caste
 * **Staff** favors capacity and combat use.
 * **Scepter** is a compact specialized form.
 
-The tree begins at `BASETHAUMATURGY`, then unlocks Gold, Brass, Thaumium and Void caps; Greatwood, Elemental and Silverwood rods; Staff/Scepter forms; and Elemental, Silverwood and Primal cores. `CAP_MATERIAL_ALL`, `CAP_MATERIAL_ADD`, `STAFF_ALL` and `STAFF_ADD` extend parts using installed integrations.
+The tree begins at Basic Thaumaturgy (`BASETHAUMATURGY`), then unlocks Gold, Brass, Thaumium and Void caps; Greatwood, Elemental and Silverwood rods; Staff/Scepter forms; and Elemental, Silverwood and Primal cores. Exotic Wand Materials (`CAP_MATERIAL_ALL`), Additional Wand Caps (`CAP_MATERIAL_ADD`), Additional Rods (`STAFF_ALL`) and Exotic Rods (`STAFF_ADD`) extend parts using installed integrations.
 
 ## Cost model
 
@@ -42,7 +42,7 @@ At the beginning of wand progression, a wand can only be recharged directly
 from an **Aura Node**. Finding, preserving and safely accessing a node is
 therefore required before a wand can be used regularly.
 
-Later, `WANDCHARGE` unlocks blocks that make charging more convenient and
+Later, Wand Charging Array (`WANDCHARGE`) unlocks blocks that make charging more convenient and
 allow it to be integrated into a thaumaturge's workshop:
 
 * **Arcane Wand Workbench Charger** charges a wand placed in the Arcane Wand
@@ -58,5 +58,4 @@ allow it to be integrated into a thaumaturge's workshop:
 
 * Compare part tooltips before assembly.
 * Keep vis percentage and aspect discount conceptually separate.
-* A recipe may match but remain unavailable when the wand lacks vis or aspects.
 * Optional Ichor parts use configurable Thaumic Tinkerer item IDs.

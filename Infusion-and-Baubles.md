@@ -6,15 +6,15 @@ Thaumic Forever expands infusion with custom infusion enchantments, runic bauble
 
 | Research | Unlocks |
 | --- | --- |
-| `NEWINFUSION` | Custom infusion enchantments for tools, weapons and armor. |
-| `NEWRUNICS` | Runic rings and amulets crafted through infusion. |
-| `CLOAK` | Shadow cloak baubles for body and head slots. |
+| New Infusion Enchantment (`NEWINFUSION`) | Custom infusion enchantments for tools, weapons and armor. |
+| New Runics (`NEWRUNICS`) | Runic rings and amulets crafted through infusion. |
+| Shadowed Cloak (`CLOAK`) | Shadow cloak baubles for body and head slots. |
 
-`NEWRUNICS` and `CLOAK` both branch from `NEWINFUSION`.
+New Runics (`NEWRUNICS`) and Shadowed Cloak (`CLOAK`) both branch from New Infusion Enchantment (`NEWINFUSION`).
 
 ## Infusion enchantments
 
-`NEWINFUSION` unlocks special effects applied directly to equipment through infusion crafting.
+New Infusion Enchantment (`NEWINFUSION`) unlocks special effects applied directly to equipment through infusion crafting.
 
 | Infusion enchantment | Target | Effect |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ Thaumic Forever expands infusion with custom infusion enchantments, runic bauble
 
 ## Runic baubles
 
-`NEWRUNICS` unlocks the main runic bauble set.
+New Runics (`NEWRUNICS`) unlocks the main runic bauble set.
 
 | Bauble | Slot | Effect |
 | --- | --- | --- |
@@ -42,7 +42,7 @@ Thaumic Forever expands infusion with custom infusion enchantments, runic bauble
 
 ## Cloaks
 
-`CLOAK` unlocks shadow cloak equipment.
+Shadowed Cloak (`CLOAK`) unlocks shadow cloak equipment.
 
 | Item | Slot | Effect |
 | --- | --- | --- |

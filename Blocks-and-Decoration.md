@@ -11,7 +11,7 @@ Internal multiblock parts, temporary effect blocks and development markers are n
 | Block | Function |
 | --- | --- |
 | Greatwood Table | Can be transformed into an Old Research Table by using Scribing Tools on it. |
-| Double Table | Uses items with matching aspects to decipher research scrolls. |
+| Double Table | Uses items with matching aspects to decipher research scrolls. See [Research Scrolls (TC3 Research) and Double Table](Research-Scrolls-and-Double-Table). |
 | Great Research Table | Automatically completes Research Notes using Scribing Tools, experience, Cognitio essentia and a nearby Big Jar. |
 | Deconstruction Table | Converts items containing aspects into Knowledge Fragments. |
 | Arcane Wand Workbench | Crafts and modifies modular wands using the aspects stored inside them. |
@@ -25,6 +25,8 @@ Using Scribing Tools on a Greatwood Table transforms it into an Old Research Tab
 The Scribing Tools are placed directly into the created Research Table.
 
 ## Double Table
+
+The complete scroll workflow is documented in [Research Scrolls (TC3 Research) and Double Table](Research-Scrolls-and-Double-Table).
 
 The Double Table is used to decipher unidentified research scrolls.
 
@@ -128,10 +130,17 @@ Right-click the pedestal with a compatible item to place it. Right-click again t
 | Block | Capacity or function |
 | --- | --- |
 | Void Chest | 72-slot inventory shared between linked Void Chests. |
+| Abandoned Chest | 27-slot dungeon container used for special Hilltop Stones loot. |
 | Big Jar | Stores brains, experience |
 | Jarred Node | Contains a captured aura node for transportation. |
 
 
+
+## Abandoned Chest
+
+The Abandoned Chest is the special chest used by Hilltop Stones. During structure generation, a normal chest is replaced with an Abandoned Chest when its generated loot contains an Empty Focus.
+
+It keeps the generated inventory, uses a custom chest model, and supports normal opening animation and chest sounds. The block has 27 inventory slots and uses the Hilltop Stones loot table.
 
 ## Void Chest
 
@@ -590,6 +599,9 @@ Detailed setup and safety information is available in [Aura Nodes and Primal Aur
 | Silver Block | Metal storage block available with standard ore generation. |
 | Smooth Stone | Building block used by Thaumic Forever structures. |
 | Obsidian Totem | Decorative block used by naturally generated Obsidian Totems. |
+| Ancient Pedestal | Structure block found in Hilltop Stones; scanning it unlocks the Hilltop Stones research. |
+| Balanced Crystal | Growable primal crystal block that produces Balanced Crystal Shards when harvested. |
+| Custom Flower Pot | Stores plantable blocks and returns the stored plant when emptied or broken. |
 | Greatwood Door | Wooden Greatwood-style door. |
 | Silverwood Door | Wooden Silverwood-style door. |
 | Arcane Door | Reinforced metal door controlled by redstone. |

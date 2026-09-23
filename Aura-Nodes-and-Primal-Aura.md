@@ -4,33 +4,32 @@ Thaumic Forever reintroduces physical aura nodes and adds a separate Primal Aura
 
 ## Research progression
 
-The aura and node system starts with `VISAURA`. This research introduces aura nodes, primal aura and the basic rules for observing and extracting energy from nodes.
+The aura and node system starts with Aura and Nodes (`VISAURA`). This research introduces aura nodes, primal aura and the basic rules for observing and extracting energy from nodes.
 
 Main progression:
 
-`VISAURA` → `AURANODE`
+Aura and Nodes (`VISAURA`) to Aura Node (`AURANODE`)
 
-After `AURANODE`, the node branch expands into several directions:
+After Aura Node (`AURANODE`), the node branch expands into several directions:
 
 | Research | Unlocks |
 | --- | --- |
-| `AURANODE` | Detailed aura node knowledge, node types and node behavior. |
-| `STABILIZER` | Basic Node Stabilizer for safely holding and controlling nodes. |
-| `BUFFSTABILIZER` | Advanced Node Stabilizer and Port-based aspect extraction. |
-| `NODEJAR` | Capturing aura nodes inside a jar for transport. |
-| `NODEMAGNET` | Moving aura nodes by attracting them with a Node Magnet. |
-| `TRANSDUCER` | Converting stabilized nodes into Energized Nodes. |
-| `PRIMALNODE` | Advanced primal-node interaction using primordial energy. |
+| Node Stabilizers (`STABILIZER`) | Basic Node Stabilizer for safely holding and controlling nodes. |
+| Advanced Node Stabilizers (`BUFFSTABILIZER`) | Advanced Node Stabilizer and Port-based aspect extraction. |
+| Node in a Jar (`NODEJAR`) | Capturing aura nodes inside a jar for transport. |
+| Node Attraction (`NODEMAGNET`) | Moving aura nodes by attracting them with a Node Magnet. |
+| Node Transducer (`TRANSDUCER`) | Converting stabilized nodes into Energized Nodes. |
+| Singular Aura Node (`PRIMALNODE`) | Advanced primal-node interaction using primordial energy. |
 
 Related aura technologies branch from the same system:
 
 | Research | Unlocks |
 | --- | --- |
-| `AURATOTEMS` | Aura Totems for moving or balancing Primal Aura between chunks. |
-| `ESSENTIACRYSTALCONVERTER` | Crystallizer mechanics connected to aura and crystal conversion. |
-| `PRIMALAURACONVERTER` | Conversion between primal centivis and Primal Aura. |
-| `BASETHAUMATURGY` | Wand and thaumaturgy-related systems based on aura nodes. |
-| `WANDCHARGE` | Wand charging infrastructure using advanced node and centivis systems. |
+| Aura Totems (`AURATOTEMS`) | Aura Totems for moving or balancing Primal Aura between chunks. |
+| Essentia Crystallization (`ESSENTIACRYSTALCONVERTER`) | Crystallizer mechanics connected to aura and crystal conversion. |
+| Primal Aura Converter (`PRIMALAURACONVERTER`) | Conversion between primal centivis and Primal Aura. |
+| Basic Thaumaturgy (`BASETHAUMATURGY`) | Wand and thaumaturgy-related systems based on aura nodes. |
+| Wand Charging Array (`WANDCHARGE`) | Wand charging infrastructure using advanced node and centivis systems. |
 
 Some researches are hidden and appear only after the required parent researches, scans, items or crafting steps are completed.
 
@@ -45,6 +44,12 @@ Primal Aura slowly regenerates toward its local base values. Aura nodes can infl
 By default, Primal Aura can help refill ordinary Thaumcraft vis. This conversion stops when any primal aspect drops below 40% of its base value, preventing the primal aura from being completely drained.
 
 The config also includes an experimental node-bound aura mode. When enabled, ordinary Thaumcraft vis is controlled more directly by nearby Thaumic Forever aura nodes instead of being freely restored from Primal Aura.
+
+## Aura Clouds
+
+Aura Clouds are rare surface aura entities that are normally visible through Aquareia Goggles. They gradually restore ordinary Vis around themselves and periodically remove a small amount of Flux from their own chunk.
+
+Using an empty Thaumcraft Phial on an Aura Cloud creates a Phial of Aura. Normal attacks do not damage the cloud. To destroy one, hit it with either **Alumentum** or a **Causality Collapser**.
 
 ## Aura Nodes
 
@@ -106,7 +111,7 @@ The magnet is fragile and can break if it is pushed or moved too violently. The 
 
 ## Primal Node
 
-The `PRIMALNODE` research unlocks advanced interaction between aura nodes and primordial energy.
+The Singular Aura Node (`PRIMALNODE`) research unlocks advanced interaction between aura nodes and primordial energy.
 
 Using primordial power on a node can improve or alter its aspect composition and regeneration behavior, but the process is unstable and can release flux or cause dangerous side effects.
 

@@ -2,8 +2,6 @@
 
 Thaumic Forever adds ores, flowers, aura-node generation, underground dungeons, surface structures and a personal Void world.
 
-All chances listed below are generation attempts per newly generated chunk. A successful random roll can still fail because of biome, terrain, space or block-replacement checks, so the real number of generated features is usually lower.
-
 All height ranges in this page are inclusive.
 
 ## Ores and resources
@@ -24,6 +22,7 @@ All height ranges in this page are inclusive.
 | Silver Ore | Any Overworld biome | Y 6–63 | 8 | 4–10 | Stone | `Enable Standard Ore Generation` |
 
 Disabling standard ore generation also prevents Thaumic Forever from registering its Copper, Tin, Lead and Silver ores, ingots, storage blocks, item forms, ore-dictionary entries.
+
 ### Nether and End ores
 
 | Feature | Dimension | Height | Generation | Placement rule |
@@ -96,10 +95,10 @@ The listed sizes are the dimensions of the current structure templates.
 | --- | --- | --- | ---: | ---: |
 | Eldritch Ring | Overworld; biome registry name must contain `dark_forest` | Surface; block below must be solid and not water | 1 in 66 chunks | 7×10×7 |
 | Hilltop Stones | Any Overworld biome | Surface at Y 85 or higher, open sky, non-liquid ground and a small clear placement area | 1 in (`Hilltop Stones Spawn Chance`= 100) chunks | 7×5×7 |
-| Obsidian Totem | Any Overworld biome | Surface; solid ground that is not water, logs or leaves; clear air volume above | 1 in `Obsidian Totem Spawn Chance` chunks 300| Varies by variant |
-| Thaumic House | Exact chunk-origin biome must be `thaumcraft:magical_forest` | Surface on Grass, Dirt, Stone, Sand or Snow Layer | 1 in `Thaumic House Spawn Chance` eligible chunks | 12×10×15 |
+| Obsidian Totem | Any Overworld biome | Surface; solid ground that is not water, logs or leaves; clear air volume above | 1 in `Obsidian Totem Spawn Chance` chunks | Varies by variant |
+| Taiga Maze | Overworld; biome must be a Taiga-type (`BiomeTaiga`) biome | Underground at a random origin from Y 10 to 40; no full terrain validation | 1 in `Maze Chance` chunks | 176×17×182 |
+| Thaumic House | Overworld; biome must be `thaumcraft:magical_forest` | Surface on Grass, Dirt, Stone, Sand or Snow Layer | 1 in `Thaumic House Spawn Chance` eligible chunks | 12×10×15 |
 | Underloot | Any Overworld biome | Origin at Y 10–30 with a continuous opaque ceiling above | 1 in 250 chunks | 9×10×11 |
-| Taiga Maze | A biome implemented as `BiomeTaiga` | Origin at Y 10–40 | 1 in `Maze Chance` chunks  | 176×17×182 |
 | Personal Void Structure | Void dimension `2505` | Generated at Y 64 when first requested for a player | Not random chunk generation | 53×29×54 |
 
 A structure attempt can still fail after its chance succeeds.
@@ -116,6 +115,11 @@ A random X/Z position is selected inside the chunk and the structure is placed a
 ## Hilltop Stones
 
 Hilltop Stones can attempt to generate in **any Overworld biome**, but only on sufficiently high and exposed terrain.
+
+### Other structures
+Personal Void area
+ Void structure and the separate Void Trader area
+
 
 ### Generation conditions
 
@@ -242,7 +246,7 @@ This is only a vertical-column check. The generator does not validate the entire
 
 The current template contains:
 
-* four normal chests;
+* four empty chests;
 * one trapped chest;
 * one rare Thaumcraft loot urn;
 * one Pech.
@@ -253,7 +257,9 @@ The trapped chest receives the custom loot table:
 
 The other normal chests are not assigned this custom loot table by the generator.
 
-## Taiga Maze
+## Dungeons
+
+### Taiga Maze
 
 The Taiga Maze is a large underground dungeon generated in Taiga-type biomes.
 

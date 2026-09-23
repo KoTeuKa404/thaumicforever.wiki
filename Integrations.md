@@ -7,16 +7,20 @@ Thaumic Forever supports several optional mods, adding new recipes, research, ma
 
 | Mod | Status | Integration |
 | --- | --- | --- |
-| Baubles | Supported | Required for wearable baubles and the Mystic Slots system. |
+| Baubles | Required by Thaumcraft | The original implementation enables Thaumic Forever's Mystic Slots; compatible forks can provide normal Baubles slots but disable Mystic Slots. |
 | JEI | Recommended | Displays recipes and adds recipe support for Thaumic Forever machines. |
 | Thaumic JEI | Supported | Thaumic Forever's Arcane Wand Workbench recognizes its Arcane Crafting recipe categories. |
 | GroovyScript | Optional | Allows modpack creators to configure parts of the built-in Old Research system. |
 
 ## Baubles compatibility
 
-Thaumic Forever's Mystic Slots system works only with the original `Baubles` mod.
+Thaumcraft requires the Baubles API. Thaumic Forever's Mystic Slots expansion
+works only with the original `Baubles` implementation. See [Mystic Slots](Mystic-Slots)
+for the slot and research mapping details.
 
-Baubles forks and replacements such as BaublesEX and Bubbles are detected, but the Mystic Slots modifications are disabled to avoid incompatible changes to the Baubles API.
+Baubles forks and replacements such as BaublesEX and Bubbles are detected, but
+only the Mystic Slots expansion is disabled. Normal Baubles slots, Bauble items
+and Thaumcraft remain available.
 
 
 ## JEI integration
@@ -43,10 +47,11 @@ The integration adds:
 | Industrial Upgrade | `industrialupgrade` | Native clusters, alchemy, machine components and advanced solar-panel recipes. |
 | Applied Energistics 2 | `appliedenergistics2` | Certus Quartz clusters and quartz alchemy. |
 | Astral Sorcery | `astralsorcery` | Astral Alchemy and a Collector Crystal infusion recipe. |
-| Thaumic Additions: Reconstructed | `thaumadditions` | Wand components, new Primal research and the Primordial Guardian. |
+| Thaumic Additions: Reconstructed | `thaumadditions` or `thaumicadditions` | Wand components, new Primal research and the Primordial Guardian. |
+| Thaumic Attempts | `thaumicattempts` | Paradox aspect compatibility. |
 | Thaumic Bases | `thaumicbases` | Thauminite wand cap, Thauminite plate processing and Ender Leaves drops. |
-| Planar Artifice | `planarartifice` | Alkimium and Bismuth wand caps and aspect compatibility. |
-| Thaumic Tinkerer Unofficial| `thaumictinkerer` | Ichorium wand cap and Ichorcloth wand rod. |
+| Planar Artifice | `planarartifice` | Alkimium and Bismuth wand caps, Alkimium Aquareia and Alkimium Ichorous Smelters, and aspect compatibility. |
+| Thaumic Tinkerer Unofficial / KAMI | `thaumictinkerer` or `kami` | Ichorium wand cap, Ichorcloth wand rod and Ichorous Smelter support. |
 | Thaumic Augmentation | `thaumicaugmentation` | Impetus support, focus compatibility and research integration. |
 | Thaumic Concilium | Detected through its entities | Trade Seal support for Thaumaturges. |
 | Crimson Revelations | Detected through its entities | Adds a special drop to the Overgrown Taintacle. |
@@ -92,7 +97,7 @@ Embers adds:
 
 The Archaic Rod slowly restores its stored charge and works especially well in hot environments.
 
-The `EMBERSALKIMIA` research also provides alchemical compatibility with Embers addons.
+The Embers Alchemy (`EMBERSALKIMIA`) research also provides alchemical compatibility with Embers addons.
 
 ### Aetherworks
 
@@ -104,7 +109,7 @@ When Soot is installed, Embers Alchemy gains a crucible recipe for Sulfur Ore.
 
 ## Immersive Engineering
 
-The `IMMERALKIMIA` research adds an alternative crucible method for obtaining Steel.
+The Immersive Alchemy (`IMMERALKIMIA`) research adds an alternative crucible method for obtaining Steel.
 
 The recipe accepts Steel through the Ore Dictionary, allowing it to work with compatible Steel Ingots registered by other mods as well.
 
@@ -123,7 +128,7 @@ It adds:
 
 Thaumium Core and Void Core are integration-only crafting components and are not used by standalone Thaumic Forever recipes.
 
-The related content is unlocked through `IUALKIMIA`, displayed as **Industrial Alchemy**.
+The related content is unlocked through Industrial Alchemy (`IUALKIMIA`), displayed as **Industrial Alchemy**.
 
 ## Applied Energistics 2
 
@@ -138,7 +143,7 @@ The cluster system provides an additional thaumaturgical way to process AE2 quar
 
 ## Astral Sorcery
 
-The `ASTRALALKIIA` research adds Astral Sorcery alchemy.
+The Astral Alchemy (`ASTRALALKIIA`) research adds Astral Sorcery alchemy.
 
 It includes crucible methods for creating:
 
@@ -162,7 +167,7 @@ Thaumic Additions: Reconstructed uses the mod ID `thaumadditions`.
 
 ### Primordial Guardian
 
-The integration adds the `PrimordialGuardian` research to the Primal category and enables the Primordial Guardian block.
+The integration adds Primordial Guardian (`PrimordialGuardian`) research to the Primal category and enables the Primordial Guardian block.
 
 The Guardian stores Caeles essentia and uses Primordial Pearls to grant a player one-use protection from death.
 
@@ -173,6 +178,13 @@ When the protection activates:
 * the stored protection is consumed.
 
 Primordial Guardian research can also appear among Primal research scrolls.
+
+## Thaumic Attempts
+
+Thaumic Attempts uses the mod ID `thaumicattempts` and provides the Paradox
+aspect. Thaumic Forever recognizes it in the aura-node configuration; it is
+excluded from newly generated nodes by default through `Aura Node Aspect
+Blacklist`.
 
 ## Thaumic Bases
 
@@ -190,20 +202,31 @@ Thaumic Bases Ender Leaves gain a chance to drop an Ender Pearl when broken.
 Planar Artifice adds:
 
 * Alkimium Cap;
-* Bismuth Cap.
+* Bismuth Cap;
+* Alkimium Aquareia Smelter;
+* Alkimium Ichorous Smelter.
 
-Thaumic Forever also recognizes Planar Artifice aspects in compatible infusion and time-related recipes.
+Thaumic Forever also recognizes Planar Artifice aspects in compatible infusion
+and time-related recipes. The two Alkimium smelter variants adapt the addon
+Aquareia and Ichorous smelters to Planar Artifice materials.
 
-The integration requires a Planar Artifice version containing the expected Alkimium and Bismuth materials. If those items are unavailable, their recipes are not registered.
+The integration requires a Planar Artifice version containing the expected
+Alkimium and Bismuth materials and smeltery blocks. If those items are
+unavailable, the affected recipes are not registered.
 
 ## Thaumic Tinkerer and KAMI
 
 Thaumic Forever can add:
 
 * Ichorium Cap;
-* Ichorcloth Rod.
+* Ichorcloth Rod;
+* Ichorous Smelter support.
 
 The compatibility system first searches for matching Ore Dictionary entries and then checks known Thaumic Tinkerer KAMI materials.
+
+The Ichorous Smelter is registered when a supported Ichor or Ichorium material
+is available. Both Thaumic Tinkerer Unofficial and KAMI materials are
+recognized, and custom materials can be supplied through the configuration.
 
 Custom Ichor materials can be specified in the configuration:
 

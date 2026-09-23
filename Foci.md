@@ -25,12 +25,30 @@ friendly creatures.
 
 ## Progression
 
-Standard additions are spread through `NEWAUROMANCY` and its related entries.
+Standard additions are spread through Mastery of the Auromancy (`NEWAUROMANCY`) and its related entries.
 
 The Primal category contains three independent focus researches:
-`PRIMAL_FOCI`, `PRIMAL_ELEMENT` and `PRIMAL_RUPTURE`. They are separate
+Focus Effect: Chaos (`PRIMAL_FOCI`), Focus Effect: Primal Elements (`PRIMAL_ELEMENT`) and Focus Effect: Primal Rupture (`PRIMAL_RUPTURE`). They are separate
 effects rather than stages of one research chain.
 
-`FOCUS_4` and `FOCUS_5` (Blank Ultimate Focus) provide expanded complexity
+Blank Max Focus (registry ID: `focus_4`) and Blank Ultimate Focus (registry ID: `focus_5`) provide expanded complexity
 limits. Their configured defaults are 80 and 120 complexity respectively;
 pack authors can change both values in `thaumicforever.cfg`.
+
+## Obtaining the two expanded foci
+
+Both items are made with Infusion Crafting after unlocking Mastery of the
+Auromancy (`NEWAUROMANCY`). The exact aspect costs and instability are shown
+in the Thaumonomicon and JEI.
+
+| Focus | Registry ID | How to obtain |
+| --- | --- | --- |
+| Blank Max Focus | `thaumicforever:focus_4` | Infusion recipe unlocked by `NEWAUROMANCY`; see the Thaumonomicon or JEI for the recipe. |
+| Blank Ultimate Focus | `thaumicforever:focus_5` | An advanced infusion made from an Empty Focus after the `NEWAUROMANCY` addendum is unlocked. |
+
+Empty Focus can be found in Hilltop Stones dungeon chests. When a Hilltop
+Stones chest generates an Empty Focus, it is replaced with an Abandoned Chest.
+
+Blank Max Focus has a default complexity capacity of 80. Blank Ultimate Focus
+has a default capacity of 120 and requires Blank Max Focus as part of its
+infusion.

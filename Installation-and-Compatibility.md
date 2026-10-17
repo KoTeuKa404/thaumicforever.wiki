@@ -66,7 +66,7 @@ behavior are registered only when the required mod is detected.
 | Immersive Engineering | `immersiveengineering` | Immersive Alchemy and an alternative Steel recipe |
 | Industrial Upgrade | `industrialupgrade` | Native clusters, Industrial Alchemy, machine components and solar-panel recipes |
 | Applied Energistics 2 | `appliedenergistics2` | Certus Quartz clusters and quartz alchemy |
-| Astral Sorcery | `astralsorcery` | Astral Alchemy and Collector Crystal infusion |
+| Astral Sorcery | `astralsorcery` | Astral Alchemy and Collector Crystal infusion and cap|
 | Thaumic Additions: Reconstructed | `thaumadditions` or `thaumicadditions` | Wand components, Primal research and the Primordial Guardian |
 | Thaumic Attempts | `thaumicattempts` | Paradox aspect compatibility |
 | Thaumic Bases | `thaumicbases` | Thauminite wand cap, Thauminite processing and Ender Leaves drops |

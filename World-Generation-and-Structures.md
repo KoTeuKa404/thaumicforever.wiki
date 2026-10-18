@@ -112,14 +112,14 @@ A random X/Z position is selected inside the chunk and the structure is placed a
 * the biome registry name contains `dark_forest`;
 * the block directly below the placement position is solid and is not Water or Flowing Water.
 
-## Hilltop Stones
-
-Hilltop Stones can attempt to generate in **any Overworld biome**, but only on sufficiently high and exposed terrain.
 
 ### Other structures
 Personal Void area
  Void structure and the separate Void Trader area
 
+## Hilltop Stones
+
+Hilltop Stones can attempt to generate in **any Overworld biome**, but only on sufficiently high and exposed terrain
 
 ### Generation conditions
 

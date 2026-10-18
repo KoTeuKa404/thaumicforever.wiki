@@ -42,7 +42,7 @@ The index is sorted alphabetically. Some entries are infrastructure or dungeon u
 | Time Stone | Accelerates nearby ticking tile entities in a small area. |
 | Void Beacon | Uses essentia and nearby flux rifts to produce configured outputs into adjacent inventories. |
 | Void Chest | Shared void-linked storage. Chests can be linked with a name tag. |
-| Wand Recharge Pedestal | Recharges a wand or other compatible caster from a CV supply |
+| Wand Recharge Pedestal | Recharges a wand or other compatible caster using CV supplied through a Port. |
 
 ## Big Jar and the Great Research Table
 

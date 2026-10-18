@@ -127,8 +127,7 @@ The Primal Dioptria displays a map of the selected primal aura in the surroundin
 
 The Arcane Workbench Wand Charger is an integrated charging array intended to work with an Arcane Wand Workbench. It can draw from suitable local aura conditions or from a CV network through Ports.
 
-The Wand Recharge Pedestal is the direct-use version: insert a wand or compatible caster to recharge it, then retrieve it when the charge is restored. It can use incoming primal CV and nearby compatible aura sources, making it useful at the end of a CV network.
-
+The Wand Recharge Pedestal is the direct-use version: insert a wand to recharge it, then retrieve it when the charge is restored. It uses incoming CV supplied through a Port.
 ## Primordial Guardian
 
 The Primordial Guardian is an optional late-game apparatus provided when the required Thaumic Additions content is installed. It grants temporary death denial through Primordial Pearls, but it must be continuously supplied with essentia. Misuse can destabilize nearby aura, so it belongs in a controlled endgame installation rather than beside an unprotected node.

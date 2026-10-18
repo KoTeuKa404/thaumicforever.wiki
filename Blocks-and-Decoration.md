@@ -117,8 +117,6 @@ Supported items include:
 
 | Property | Value |
 | --- | ---: |
-| Node search range | 10 blocks |
-| Charging interval | 5 ticks |
 | CV conversion | 100 CV per charge point |
 | Direct CV buffer | 200 CV per aspect |
 
